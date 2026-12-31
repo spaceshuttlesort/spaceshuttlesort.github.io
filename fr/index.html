@@ -30,6 +30,7 @@
 <footer><span>© 2026 Kaan Çeçen</span><a href="https://mkcecen.github.io/space-shuttle-sort/#fr">Assistance et contact</a><a href="https://mkcecen.github.io/space-shuttle-sort/privacy/#fr">Politique de confidentialité</a></footer></section>
 <script>
 document.getElementById('start').onclick=function(){var f=document.createElement('iframe');f.src='../play/fr.html';f.title="Niveau jouable de Space Shuttle Sort";this.replaceWith(f);f.focus()};
+(function(l){addEventListener('click',function(c){if(!l.contains(c.target))l.open=false});addEventListener('keydown',function(k){if(k.key==='Escape')l.open=false})})(document.querySelector('.lang'));
 addEventListener('message',function(m){if(m.origin===location.origin&&m.data==='store')document.getElementById('download').scrollIntoView({block:'center'})});
 </script>
 </body></html>
