@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<meta name="ad.orientation" content="portrait">
+<title>Space Shuttle Sort</title>
+<meta name="robots" content="noindex">
+<script>window.ExitApi={exit:function(){var u=navigator.userAgent;if(/iPhone|iPad|iPod/.test(u))window.open('https://apps.apple.com/app/id6834395668');else if(/Android/.test(u))window.open('https://play.google.com/store/apps/details?id=com.novagames.shuttlesort');else parent.postMessage('store',location.origin)}}</script><script>window.GAME_TEXT={"get":"下載","install":"免費下載","retry":"再試一次","a":"這一關","b":"你能解開嗎？","tip":"點選與最前方太空人同色的太空梭","full":"平台滿了！","time":"時間到！","left":" 名太空人被留下了。下載遊戲，把他們全送上太空！","win":"成功了！","winSub":"還有 1,000 個太空謎題等著你。"}</script>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="c"></canvas>
+<button id="get" class="cta"></button>
+<div id="end">
+<div id="box">
+<img id="face" src="astro_sad.png" alt="">
+<h1 id="title"></h1>
+<p id="sub"></p>
+<button id="install" class="cta"></button>
+<button id="retry"></button>
+</div>
+</div>
+<script>var LANG='zh-Hant',COLORS=[0,1,2,3,4];</script>
+<script src="engine.js"></script>
+<script src="game.js"></script>
+</body>
+</html>
